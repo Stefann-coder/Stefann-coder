@@ -40,3 +40,4 @@ Scripts and documentation related to Linux systems, automation, security, and re
 ## Career Direction
 
 I am pursuing opportunities in applied machine learning, AI engineering, ML infrastructure, privacy-preserving AI, and secure intelligent systems.
+I like to train Deep Neural Nets on large datasets.
